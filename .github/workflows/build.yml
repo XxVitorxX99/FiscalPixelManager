@@ -1,1 +1,0 @@
-      - run: pyinstaller --noconfirm --onefile --windowed --name FiscalPixelManager --collect-all playwright --collect-all keyring --add-data "assets;assets" main.py
